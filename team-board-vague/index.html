@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Team Board</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>Team Board</h1>
+      <p>Keep the team moving.</p>
+    </header>
+
+    <main>
+      <form id="task-form" class="task-form">
+        <input id="title" type="text" placeholder="Task title" autocomplete="off" />
+        <input id="assignee" type="text" placeholder="Assignee (optional)" autocomplete="off" />
+        <button type="submit">Add task</button>
+      </form>
+
+      <section class="board">
+        <div class="column column--todo">
+          <h2>To do <span class="count" id="count-todo">0</span></h2>
+          <div class="cards" id="todo"></div>
+        </div>
+        <div class="column column--doing">
+          <h2>Doing <span class="count" id="count-doing">0</span></h2>
+          <div class="cards" id="doing"></div>
+        </div>
+        <div class="column column--done">
+          <h2>Done <span class="count" id="count-done">0</span></h2>
+          <div class="cards" id="done"></div>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

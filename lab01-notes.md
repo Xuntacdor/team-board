@@ -109,12 +109,11 @@ npm run dev        # http://localhost:5173
 npm run build      # tsc --noEmit && vite build — passed
 ```
 
-Committed on `main`:
+Both app folders are committed on `main` and pushed to
+`git@github.com:Xuntacdor/team-board.git`:
 
-```bash
-git add -A
-git commit -m "Team board - structured prompt version"
-# 7749d4b Team board - structured prompt version
+```text
+a881cf8 Lab 01: Team Board demo (vague + structured)
 ```
 
 ### Edge-case checks (headless Chrome)
